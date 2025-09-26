@@ -3,8 +3,6 @@
 <h3 align="center">A passionate frontend developer from Algeria</h3>
 <img align="right" alt="Coding" width="400" src= https://i.pinimg.com/originals/e1/85/18/e18518c6d24257c6fb02e3c95a862d85.gif>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=a-meiem27&label=Profile%20views&color=0e75b6&style=flat" alt="a-meiem27" /> </p>
-
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=a-meiem27" alt="a-meiem27" /></a> </p>
  <p>- 🎓 I’m a third-year Computer Science student, passionate about web development and software engineering. </p>
  <p>- 💻 I enjoy building modern and user-friendly websites, exploring algorithms, and learning new technologies. </p>
